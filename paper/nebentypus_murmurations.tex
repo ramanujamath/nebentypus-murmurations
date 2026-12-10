@@ -349,7 +349,7 @@ The main term in Theorem~\ref{thm:compositenat} dominates for $p\le N^{7/5-\delt
 \toprule
 $N$ & & $\prod_{\ell\mid N}\frac{\ell^2}{\ell^2-1}$ & fit, $k=2$ & fit, $k=3$ & fit, $k=4$\\
 \midrule
-797 & prime & 1.0000 & 1.0037 & -- & -- \\
+797 & prime & 1.0000 & 1.0037 & 1.0013 & 1.0011 \\
 471 & $3\cdot157$ & 1.1250 & 1.1409 & 1.1283 & 1.1269\\
 687 & $3\cdot229$ & 1.1250 & 1.1347 & 1.1275 & 1.1272\\
 865 & $5\cdot173$ & 1.0417 & 1.0496 & 1.0463 & 1.0448\\
@@ -434,7 +434,7 @@ Combined with $\sum_m(m+2)|c_m|\ll_k(1+a)^2$, this yields
 \]
 and the error is $O(N^{1+\varepsilon}(1+p/N))$. The denominator is
 \[
-\sum_{\chi\in\cX_k(N)}\dim S_k(N,\chi)=|\cX_k(N)|\,\frac{(k-1)\nu(N)}{12}\bigl(1+O(N^{-1+\varepsilon})\bigr),\qquad |\cX_k(N)|=\tfrac12\Bigl(\prod_{\ell\mid N}(\ell-2)\pm1\Bigr).
+\sum_{\chi\in\cX_k(N)}\dim S_k(N,\chi)=|\cX_k(N)|\,\frac{(k-1)\nu(N)}{12}\bigl(1+O(N^{-1+\varepsilon})\bigr),\qquad |\cX_k(N)|=\tfrac12\Bigl(\prod_{\ell\mid N}(\ell-2)+(-1)^{k+\omega(N)}\Bigr).
 \]
 Dividing, and using
 \[
@@ -510,15 +510,15 @@ For $p\asymp N^2$ the argument of $J_{k-1}(4\pi\sqrt{p/N}/r)$ is $\asymp\sqrt N/
 \bibitem{Car} J.~Cardi, Joint level-weight murmurations: prime averaging and the cubic pointwise range, arXiv:2607.08982.
 \bibitem{CS} H.~Cohen and F.~Str\"omberg, \emph{Modular Forms: A Classical Approach}, Graduate Studies in Mathematics 179, Amer. Math. Soc., 2017.
 \bibitem{Cow} A.~Cowan, Murmurations and ratios conjectures, arXiv:2408.12723.
-\bibitem{HLOP} Y.-H.~He, K.-H.~Lee, T.~Oliver and A.~Pozdnyakov, Murmurations of elliptic curves, \emph{Exp. Math.}
+\bibitem{HLOP} Y.-H.~He, K.-H.~Lee, T.~Oliver and A.~Pozdnyakov, Murmurations of elliptic curves, \emph{Exp. Math.} \textbf{34} (2025), no.~3, 528--540.
 \bibitem{ILS} H.~Iwaniec, W.~Luo and P.~Sarnak, Low lying zeros of families of $L$-functions, \emph{Publ. Math. IH\'ES} \textbf{91} (2000), 55--131.
 \bibitem{IK} H.~Iwaniec and E.~Kowalski, \emph{Analytic Number Theory}, Amer. Math. Soc. Colloquium Publications 53, 2004.
 \bibitem{KL} C.~I.~Kuan and D.~Lesesvre, Murmurations using Petersson trace formula, arXiv:2507.11418.
 \bibitem{LD} D.~Lowry-Duda, On murmurations and trace formulas, arXiv:2506.01640.
-\bibitem{LOP} K.-H.~Lee, T.~Oliver and A.~Pozdnyakov, Murmurations of Dirichlet characters, \emph{Int. Math. Res. Not. IMRN}.
+\bibitem{LOP} K.-H.~Lee, T.~Oliver and A.~Pozdnyakov, Murmurations of Dirichlet characters, \emph{Int. Math. Res. Not. IMRN} \textbf{2025}, no.~1, rnae277.
 \bibitem{Tom} L.~Tomczak, Murmurations in the depth aspect for Maass and modular forms, arXiv:2606.08353.
 \bibitem{Wat} G.~N.~Watson, \emph{A Treatise on the Theory of Bessel Functions}, 2nd ed., Cambridge University Press, 1944.
-\bibitem{Zub} N.~Zubrilina, Murmurations, \emph{Invent. Math.} (2025).
+\bibitem{Zub} N.~Zubrilina, Murmurations, \emph{Invent. Math.} (2025), 627--680, \texttt{doi:10.1007/s00222-025-01347-8}.
 \end{thebibliography}
 
 \end{document}

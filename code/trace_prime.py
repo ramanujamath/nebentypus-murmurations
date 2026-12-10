@@ -55,8 +55,14 @@ def trace(n, q, chi, k, H):
         if D <= 0:
             continue
         mu = sum(chi[x] for x in range(q) if (x * x - t * x + n) % q == 0)
-        # assumes q does not divide any f with f^2 | D (checked by caller's choice of n)
         s2 += Pk(t, n, k) * H[D] * mu
+        # Orders whose conductor f is divisible by q have local factor (q+1) chi(t/2)
+        # (Cohen's mu(t,f,n) with N_f = q: double root x = t/2).  Their total class-number
+        # weight is H(D/q^2), so correct the term above accordingly.  This only occurs when
+        # q^2 | 4n - t^2, which is impossible if q | n.
+        if D % (q * q) == 0 and (D // (q * q)) % 4 in (0, 3):
+            muq = (q + 1) * chi[(t * pow(2, -1, q)) % q]
+            s2 += Pk(t, n, k) * H[D // (q * q)] * (muq - mu)
     tot += -0.5 * s2
     s3 = 0j
     for d in range(1, n + 1):
