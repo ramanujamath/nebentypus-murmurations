@@ -2,7 +2,7 @@
 with the Atkin-Li formula (Lemma 4 of the paper)."""
 from trace_prime import *
 H=hurwitz_table(2000)
-for (q,k) in [(13,2),(17,2),(7,4),(5,4),(5,5),(7,6),(5,6)]:
+for (q,k) in [(11,3),(13,2),(17,2),(7,4),(5,4),(5,5),(7,6),(5,6)]:
   for j in range(1,q-1):
     chi=char_table(q,j)
     if abs(chi[q-1]-(-1)**k)>1e-9: continue
@@ -13,4 +13,5 @@ for (q,k) in [(13,2),(17,2),(7,4),(5,4),(5,5),(7,6),(5,6)]:
     z=cmath.exp(1.3j)/math.sqrt(q); w=-1/(q*z)
     eta=q**(k/2)*(q*z)**(-k)*f(w,a)/f(z,ac)
     g=sum(chi[x]*cmath.exp(2j*math.pi*x/q) for x in range(q))
-    print(q,k,j,"ratio eta/(g q^(k/2-1)/a(q)) =",np.round(eta/(q**(k/2-1)*g/a[q]),6))
+    # (eq:AL) of the paper: eta_f = chi(-1) tau(chi) q^{k/2-1} / a_f(q); the ratio should be 1.
+    print(q,k,j,"ratio eta/(chi(-1) g q^(k/2-1)/a(q)) =",np.round(eta/(chi[q-1]*q**(k/2-1)*g/a[q]),6))
